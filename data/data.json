@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "generated": "2026-09-25T16:06:57+00:00",
-  "commit": "13f37952db2bae39f4150c2b0600a158fdcda341",
-  "count": 846,
+  "generated": "2026-11-12T01:20:24+00:00",
+  "commit": "3b7297c50e67fa8e998e72ed07dc352b724b9387",
+  "count": 864,
   "sites": [
     {
       "id": "ca-detectiuconan",
@@ -1211,6 +1211,27 @@
       "language": "EN"
     },
     {
+      "id": "en-approximatelyup",
+      "origins_label": "Approximately Up Fandom Wiki",
+      "origins": [
+        {
+          "origin": "Approximately Up Fandom Wiki",
+          "origin_base_url": "approximately-up.fandom.com",
+          "origin_content_path": "/wiki/",
+          "origin_main_page": "Approximately_Up_Wiki"
+        }
+      ],
+      "destination": "Approximately Up Wiki",
+      "destination_base_url": "approximatelyup.wiki.gg",
+      "destination_platform": "mediawiki",
+      "destination_icon": "approximatelyupwiki.png",
+      "destination_main_page": "Approximately_Up_Wiki",
+      "destination_search_path": "/index.php",
+      "destination_content_path": "/wiki/",
+      "destination_host": "wiki.gg",
+      "language": "EN"
+    },
+    {
       "id": "en-arcraiders",
       "origins_label": "Arc Raiders Fandom Wiki",
       "origins": [
@@ -2224,6 +2245,27 @@
       "language": "EN"
     },
     {
+      "id": "en-blocktales",
+      "origins_label": "Block Tales Fandom Wiki",
+      "origins": [
+        {
+          "origin": "Block Tales Fandom Wiki",
+          "origin_base_url": "block-tales.fandom.com",
+          "origin_content_path": "/wiki/",
+          "origin_main_page": "Block_Tales_Wiki"
+        }
+      ],
+      "destination": "Block Tales Wiki",
+      "destination_base_url": "blocktales.miraheze.org",
+      "destination_platform": "mediawiki",
+      "destination_icon": "blocktaleswiki.png",
+      "destination_main_page": "Block_Tales_Wiki",
+      "destination_search_path": "/w/index.php",
+      "destination_content_path": "/wiki/",
+      "destination_host": "Miraheze",
+      "language": "EN"
+    },
+    {
       "id": "en-blood",
       "origins_label": "Blood 1997 Fandom Wiki",
       "origins": [
@@ -3159,6 +3201,27 @@
       "language": "EN"
     },
     {
+      "id": "en-convallaria",
+      "origins_label": "Sword of Convallaria Fandom Wiki",
+      "origins": [
+        {
+          "origin": "Sword of Convallaria Fandom Wiki",
+          "origin_base_url": "convallaria.fandom.com",
+          "origin_content_path": "/wiki/",
+          "origin_main_page": "Sword_of_Convallaria_Wiki"
+        }
+      ],
+      "destination": "Sword of Convallaria Wiki",
+      "destination_base_url": "swordofconvallaria.wiki.gg",
+      "destination_platform": "mediawiki",
+      "destination_icon": "swordofconvallariawiki.png",
+      "destination_main_page": "Sword_of_Convallaria_Wiki",
+      "destination_search_path": "/index.php",
+      "destination_content_path": "/wiki/",
+      "destination_host": "wiki.gg",
+      "language": "EN"
+    },
+    {
       "id": "en-conwaysgameoflife",
       "origins_label": "Conway's Game of Life Fandom Wiki",
       "origins": [
@@ -4082,6 +4145,27 @@
       "language": "EN"
     },
     {
+      "id": "en-disillusionst",
+      "origins_label": "Disillusion ST Fandom Wiki",
+      "origins": [
+        {
+          "origin": "Disillusion ST Fandom Wiki",
+          "origin_base_url": "disillusion-st.fandom.com",
+          "origin_content_path": "/wiki/",
+          "origin_main_page": "Disillusion_ST_Wiki"
+        }
+      ],
+      "destination": "Disillusion ST Wiki",
+      "destination_base_url": "disillusionst.wiki.gg",
+      "destination_platform": "mediawiki",
+      "destination_icon": "disillusionstwiki.png",
+      "destination_main_page": "Disillusion_ST_Wiki",
+      "destination_search_path": "/index.php",
+      "destination_content_path": "/wiki/",
+      "destination_host": "wiki.gg",
+      "language": "EN"
+    },
+    {
       "id": "en-doctorwho",
       "origins_label": "Doctor Who Fandom & Neoseeker Wikis",
       "origins": [
@@ -4173,6 +4257,27 @@
       "destination_main_page": "Main_Page",
       "destination_search_path": "/wiki/index.php",
       "destination_content_path": "/wiki/",
+      "language": "EN"
+    },
+    {
+      "id": "en-doloctown",
+      "origins_label": "DolocTown Fandom Wiki",
+      "origins": [
+        {
+          "origin": "DolocTown Fandom Wiki",
+          "origin_base_url": "doloctown.fandom.com",
+          "origin_content_path": "/wiki/",
+          "origin_main_page": "DolocTown_Wiki"
+        }
+      ],
+      "destination": "Doloc Town Wiki",
+      "destination_base_url": "doloctown.wiki.gg",
+      "destination_platform": "mediawiki",
+      "destination_icon": "doloctownwiki.png",
+      "destination_main_page": "Doloc_Town_Wiki",
+      "destination_search_path": "/index.php",
+      "destination_content_path": "/wiki/",
+      "destination_host": "wiki.gg",
       "language": "EN"
     },
     {
@@ -4690,6 +4795,27 @@
       "destination_search_path": "/index.php",
       "destination_content_path": "/wiki/",
       "destination_host": "wiki.gg",
+      "language": "EN"
+    },
+    {
+      "id": "en-dynamixc4cat",
+      "origins_label": "Dynamix Fandom Wiki",
+      "origins": [
+        {
+          "origin": "Dynamix Fandom Wiki",
+          "origin_base_url": "dynamixc4cat.fandom.com",
+          "origin_content_path": "/wiki/",
+          "origin_main_page": "Main_Page"
+        }
+      ],
+      "destination": "Dynamix Wiki",
+      "destination_base_url": "dynamix.miraheze.org",
+      "destination_platform": "mediawiki",
+      "destination_icon": "dynamixwiki.png",
+      "destination_main_page": "Main_Page",
+      "destination_search_path": "/w/index.php",
+      "destination_content_path": "/wiki/",
+      "destination_host": "Miraheze",
       "language": "EN"
     },
     {
@@ -5547,6 +5673,27 @@
       "language": "EN"
     },
     {
+      "id": "en-feedthepit",
+      "origins_label": "Feed the Pit Fandom Wiki",
+      "origins": [
+        {
+          "origin": "Feed the Pit Fandom Wiki",
+          "origin_base_url": "feed-the-pit.fandom.com",
+          "origin_content_path": "/wiki/",
+          "origin_main_page": "Feed_the_Pit_Wiki"
+        }
+      ],
+      "destination": "Feed The Pit Wiki",
+      "destination_base_url": "feedthepit.wiki.gg",
+      "destination_platform": "mediawiki",
+      "destination_icon": "feedthepitwiki.png",
+      "destination_main_page": "Feed_The_Pit_Wiki",
+      "destination_search_path": "/index.php",
+      "destination_content_path": "/wiki/",
+      "destination_host": "wiki.gg",
+      "language": "EN"
+    },
+    {
       "id": "en-ffxiv",
       "origins_label": "Final Fantasy XIV Fandom Wiki",
       "origins": [
@@ -6318,6 +6465,27 @@
       "language": "EN"
     },
     {
+      "id": "en-gloomwood",
+      "origins_label": "Gloomwood Fandom Wiki",
+      "origins": [
+        {
+          "origin": "Gloomwood Fandom Wiki",
+          "origin_base_url": "gloomwood.fandom.com",
+          "origin_content_path": "/wiki/",
+          "origin_main_page": "Gloomwood_Wiki"
+        }
+      ],
+      "destination": "Gloomwood Wiki",
+      "destination_base_url": "gloomwood.wiki.gg",
+      "destination_platform": "mediawiki",
+      "destination_icon": "gloomwoodwiki.png",
+      "destination_main_page": "Gloomwood_Wiki",
+      "destination_search_path": "/index.php",
+      "destination_content_path": "/wiki/",
+      "destination_host": "wiki.gg",
+      "language": "EN"
+    },
+    {
       "id": "en-gnorp",
       "origins_label": "(the) Gnorp Apologue Fandom Wiki",
       "origins": [
@@ -6506,6 +6674,30 @@
       "destination_search_path": "/w/index.php",
       "destination_content_path": "/wiki/",
       "destination_host": "ShoutWiki",
+      "language": "EN"
+    },
+    {
+      "id": "en-grimdawn",
+      "origins_label": "Grim Dawn Fandom Wiki",
+      "origins": [
+        {
+          "origin": "Grim Dawn Fandom Wiki",
+          "origin_base_url": "grimdawn.fandom.com",
+          "origin_content_path": "/wiki/",
+          "origin_main_page": "Grim_Dawn_Wiki"
+        }
+      ],
+      "destination": "Grim Dawn Wiki",
+      "destination_base_url": "grimdawn.miraheze.org",
+      "destination_platform": "mediawiki",
+      "destination_icon": "grimdawnwiki.png",
+      "destination_main_page": "Grim_Dawn_Wiki",
+      "destination_search_path": "/w/index.php",
+      "destination_content_path": "/wiki/",
+      "destination_host": "Miraheze",
+      "tags": [
+        "official"
+      ],
       "language": "EN"
     },
     {
@@ -7048,6 +7240,27 @@
       "language": "EN"
     },
     {
+      "id": "en-huntdown",
+      "origins_label": "Huntdown Fandom Wiki",
+      "origins": [
+        {
+          "origin": "Huntdown Fandom Wiki",
+          "origin_base_url": "huntdown.fandom.com",
+          "origin_content_path": "/wiki/",
+          "origin_main_page": "Huntdown_Wiki"
+        }
+      ],
+      "destination": "Huntdown Wiki",
+      "destination_base_url": "huntdown.wiki.gg",
+      "destination_platform": "mediawiki",
+      "destination_icon": "huntdownwiki.png",
+      "destination_main_page": "Huntdown_Wiki",
+      "destination_search_path": "/index.php",
+      "destination_content_path": "/wiki/",
+      "destination_host": "wiki.gg",
+      "language": "EN"
+    },
+    {
       "id": "en-huntertheparenting",
       "origins_label": "Hunter: The Parenting Fandom Wiki",
       "origins": [
@@ -7234,6 +7447,27 @@
       "destination_platform": "mediawiki",
       "destination_icon": "icaruswiki.png",
       "destination_main_page": "ICARUS_Wiki",
+      "destination_search_path": "/index.php",
+      "destination_content_path": "/wiki/",
+      "destination_host": "wiki.gg",
+      "language": "EN"
+    },
+    {
+      "id": "en-idlebossrush",
+      "origins_label": "IDLE BOSS RUSH Fandom Wiki",
+      "origins": [
+        {
+          "origin": "IDLE BOSS RUSH Fandom Wiki",
+          "origin_base_url": "idle-boss-rush.fandom.com",
+          "origin_content_path": "/wiki/",
+          "origin_main_page": "IDLE_BOSS_RUSH_Wiki"
+        }
+      ],
+      "destination": "IDLE BOSS RUSH Wiki",
+      "destination_base_url": "idlebossrush.wiki.gg",
+      "destination_platform": "mediawiki",
+      "destination_icon": "idlebossrushwiki.png",
+      "destination_main_page": "IDLE_BOSS_RUSH_Wiki",
       "destination_search_path": "/index.php",
       "destination_content_path": "/wiki/",
       "destination_host": "wiki.gg",
@@ -8589,6 +8823,27 @@
       "language": "EN"
     },
     {
+      "id": "en-mafiagame",
+      "origins_label": "Mafia Fandom Wiki",
+      "origins": [
+        {
+          "origin": "Mafia Fandom Wiki",
+          "origin_base_url": "mafiagame.fandom.com",
+          "origin_content_path": "/wiki/",
+          "origin_main_page": "Mafia_Wiki"
+        }
+      ],
+      "destination": "Mafia Wiki",
+      "destination_base_url": "mafia.wiki.gg",
+      "destination_platform": "mediawiki",
+      "destination_icon": "mafiawiki.png",
+      "destination_main_page": "Mafia_Wiki",
+      "destination_search_path": "/index.php",
+      "destination_content_path": "/wiki/",
+      "destination_host": "wiki.gg",
+      "language": "EN"
+    },
+    {
       "id": "en-magicalmixturemill",
       "origins_label": "Magical Mixture Mill Fandom Wiki",
       "origins": [
@@ -9856,6 +10111,27 @@
       "language": "EN"
     },
     {
+      "id": "en-nivalisgame",
+      "origins_label": "Nivalis Fandom Wiki",
+      "origins": [
+        {
+          "origin": "Nivalis Fandom Wiki",
+          "origin_base_url": "nivalisgame.fandom.com",
+          "origin_content_path": "/wiki/",
+          "origin_main_page": "Nivalis_Wiki"
+        }
+      ],
+      "destination": "Nivalis Wiki",
+      "destination_base_url": "nivalis.wiki.gg",
+      "destination_platform": "mediawiki",
+      "destination_icon": "nivaliswiki.png",
+      "destination_main_page": "Nivalis_Wiki",
+      "destination_search_path": "/index.php",
+      "destination_content_path": "/wiki/",
+      "destination_host": "wiki.gg",
+      "language": "EN"
+    },
+    {
       "id": "en-noisz",
       "origins_label": "NOISZ Fandom Wiki",
       "origins": [
@@ -10326,6 +10602,26 @@
       "destination_search_path": "/index.php",
       "destination_content_path": "/wiki/",
       "destination_host": "wiki.gg",
+      "language": "EN"
+    },
+    {
+      "id": "en-paperlily",
+      "origins_label": "Paper Lily Fandom Wiki",
+      "origins": [
+        {
+          "origin": "Paper Lily Fandom Wiki",
+          "origin_base_url": "paper-lily.fandom.com",
+          "origin_content_path": "/wiki/",
+          "origin_main_page": "Paper_Lily_Wiki"
+        }
+      ],
+      "destination": "Paper Lily Wiki",
+      "destination_base_url": "paperlilywiki.com",
+      "destination_platform": "mediawiki",
+      "destination_icon": "paperlilywiki.png",
+      "destination_main_page": "Main_Page",
+      "destination_search_path": "/index.php",
+      "destination_content_path": "/",
       "language": "EN"
     },
     {
@@ -11412,6 +11708,27 @@
       "destination_platform": "mediawiki",
       "destination_icon": "ratatan.png",
       "destination_main_page": "Main_Page",
+      "destination_search_path": "/index.php",
+      "destination_content_path": "/wiki/",
+      "destination_host": "wiki.gg",
+      "language": "EN"
+    },
+    {
+      "id": "en-ravenswatch",
+      "origins_label": "Ravenswatch Fandom Wiki",
+      "origins": [
+        {
+          "origin": "Ravenswatch Fandom Wiki",
+          "origin_base_url": "ravenswatch.fandom.com",
+          "origin_content_path": "/wiki/",
+          "origin_main_page": "Ravenswatch_Wiki"
+        }
+      ],
+      "destination": "Ravenswatch Wiki",
+      "destination_base_url": "ravenswatch.wiki.gg",
+      "destination_platform": "mediawiki",
+      "destination_icon": "ravenswatchwiki.png",
+      "destination_main_page": "Ravenswatch_Wiki",
       "destination_search_path": "/index.php",
       "destination_content_path": "/wiki/",
       "destination_host": "wiki.gg",
@@ -12856,7 +13173,7 @@
         }
       ],
       "destination": "Space Station 14 Wiki",
-      "destination_base_url": "wiki.spacestation14.com",
+      "destination_base_url": "spacestation14.wiki",
       "destination_platform": "mediawiki",
       "destination_icon": "ss14.png",
       "destination_main_page": "Main_Page",
@@ -13914,6 +14231,27 @@
       "destination_search_path": "/w/index.php",
       "destination_content_path": "/wiki/",
       "destination_host": "Miraheze",
+      "language": "EN"
+    },
+    {
+      "id": "en-theinfected",
+      "origins_label": "The Infected Fandom Wiki",
+      "origins": [
+        {
+          "origin": "The Infected Fandom Wiki",
+          "origin_base_url": "the-infected.fandom.com",
+          "origin_content_path": "/wiki/",
+          "origin_main_page": "The_Infected_Wiki"
+        }
+      ],
+      "destination": "The Infected Wiki",
+      "destination_base_url": "theinfected.wiki.gg",
+      "destination_platform": "mediawiki",
+      "destination_icon": "theinfectedwiki.png",
+      "destination_main_page": "The_Infected_Wiki",
+      "destination_search_path": "/index.php",
+      "destination_content_path": "/wiki/",
+      "destination_host": "wiki.gg",
       "language": "EN"
     },
     {
@@ -15765,6 +16103,27 @@
       "destination_platform": "mediawiki",
       "destination_icon": "wizardrywiki.png",
       "destination_main_page": "Wizardry_Wiki",
+      "destination_search_path": "/index.php",
+      "destination_content_path": "/wiki/",
+      "destination_host": "wiki.gg",
+      "language": "EN"
+    },
+    {
+      "id": "en-wobblylife",
+      "origins_label": "Wobbly Life Fandom Wiki",
+      "origins": [
+        {
+          "origin": "Wobbly Life Fandom Wiki",
+          "origin_base_url": "wobbly-life.fandom.com",
+          "origin_content_path": "/wiki/",
+          "origin_main_page": "Wobbly_Life_Wiki"
+        }
+      ],
+      "destination": "Wobbly Life Wiki",
+      "destination_base_url": "wobblylife.wiki.gg",
+      "destination_platform": "mediawiki",
+      "destination_icon": "wobblylifewiki.png",
+      "destination_main_page": "Wobbly_Life_Wiki",
       "destination_search_path": "/index.php",
       "destination_content_path": "/wiki/",
       "destination_host": "wiki.gg",
@@ -18822,6 +19181,27 @@
       "destination_search_path": "/index.php",
       "destination_content_path": "/wiki/",
       "destination_content_suffix": "/zh-hans",
+      "language": "ZH"
+    },
+    {
+      "id": "zh-kartrider",
+      "origins_label": "跑跑卡丁车 Fandom Wiki",
+      "origins": [
+        {
+          "origin": "跑跑卡丁车 Fandom Wiki",
+          "origin_base_url": "kartrider.fandom.com/zh",
+          "origin_content_path": "/wiki/",
+          "origin_main_page": "首页"
+        }
+      ],
+      "destination": "跑跑卡丁车Wiki",
+      "destination_base_url": "kartrider.wiki.gg/zh",
+      "destination_platform": "mediawiki",
+      "destination_icon": "kartriderwiki.png",
+      "destination_main_page": "跑跑卡丁车Wiki",
+      "destination_search_path": "/index.php",
+      "destination_content_path": "/wiki/",
+      "destination_host": "wiki.gg",
       "language": "ZH"
     },
     {
