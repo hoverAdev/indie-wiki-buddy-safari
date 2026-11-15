@@ -7,94 +7,94 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		43B81BCE307EBFFD0009E2EF /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 43B81BCD307EBFFD0009E2EF /* AppDelegate.swift */; };
-		43B81BD0307EBFFD0009E2EF /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 43B81BCF307EBFFD0009E2EF /* SceneDelegate.swift */; };
-		43B81BD3307EBFFD0009E2EF /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 43B81BD1307EBFFD0009E2EF /* LaunchScreen.storyboard */; };
-		43B81BD6307EBFFD0009E2EF /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 43B81BD4307EBFFD0009E2EF /* Main.storyboard */; };
-		43B81BDF307EBFFD0009E2EF /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 43B81BDE307EBFFD0009E2EF /* AppDelegate.swift */; };
-		43B81BE2307EBFFD0009E2EF /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 43B81BE0307EBFFD0009E2EF /* Main.storyboard */; };
-		43B81BE9307EBFFD0009E2EF /* Indie Wiki Buddy Extension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 43B81BE8307EBFFD0009E2EF /* Indie Wiki Buddy Extension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
-		43B81BF3307EBFFD0009E2EF /* Indie Wiki Buddy Extension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 43B81BF2307EBFFD0009E2EF /* Indie Wiki Buddy Extension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
-		43B81BF8307EBFFD0009E2EF /* Main.html in Resources */ = {isa = PBXBuildFile; fileRef = 43B81BBD307EBFFA0009E2EF /* Main.html */; };
-		43B81BF9307EBFFD0009E2EF /* Main.html in Resources */ = {isa = PBXBuildFile; fileRef = 43B81BBD307EBFFA0009E2EF /* Main.html */; };
-		43B81BFA307EBFFD0009E2EF /* Icon.png in Resources */ = {isa = PBXBuildFile; fileRef = 43B81BBF307EBFFA0009E2EF /* Icon.png */; };
-		43B81BFB307EBFFD0009E2EF /* Icon.png in Resources */ = {isa = PBXBuildFile; fileRef = 43B81BBF307EBFFA0009E2EF /* Icon.png */; };
-		43B81BFC307EBFFD0009E2EF /* Style.css in Resources */ = {isa = PBXBuildFile; fileRef = 43B81BC0307EBFFA0009E2EF /* Style.css */; };
-		43B81BFD307EBFFD0009E2EF /* Style.css in Resources */ = {isa = PBXBuildFile; fileRef = 43B81BC0307EBFFA0009E2EF /* Style.css */; };
-		43B81BFE307EBFFD0009E2EF /* Script.js in Resources */ = {isa = PBXBuildFile; fileRef = 43B81BC1307EBFFA0009E2EF /* Script.js */; };
-		43B81BFF307EBFFD0009E2EF /* Script.js in Resources */ = {isa = PBXBuildFile; fileRef = 43B81BC1307EBFFA0009E2EF /* Script.js */; };
-		43B81C00307EBFFD0009E2EF /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 43B81BC2307EBFFA0009E2EF /* ViewController.swift */; };
-		43B81C01307EBFFD0009E2EF /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 43B81BC2307EBFFA0009E2EF /* ViewController.swift */; };
-		43B81C02307EBFFD0009E2EF /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 43B81BC3307EBFFD0009E2EF /* Assets.xcassets */; };
-		43B81C03307EBFFD0009E2EF /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 43B81BC3307EBFFD0009E2EF /* Assets.xcassets */; };
-		43B81C04307EBFFD0009E2EF /* SafariWebExtensionHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 43B81BC5307EBFFD0009E2EF /* SafariWebExtensionHandler.swift */; };
-		43B81C05307EBFFD0009E2EF /* SafariWebExtensionHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 43B81BC5307EBFFD0009E2EF /* SafariWebExtensionHandler.swift */; };
-		43B81C25307EC0010009E2EF /* Xcode in Resources */ = {isa = PBXBuildFile; fileRef = 43B81C17307EC0010009E2EF /* Xcode */; };
-		43B81C26307EC0010009E2EF /* manifest-firefox.json in Resources */ = {isa = PBXBuildFile; fileRef = 43B81C18307EC0010009E2EF /* manifest-firefox.json */; };
-		43B81C27307EC0010009E2EF /* favicons in Resources */ = {isa = PBXBuildFile; fileRef = 43B81C19307EC0010009E2EF /* favicons */; };
-		43B81C28307EC0010009E2EF /* LICENSE in Resources */ = {isa = PBXBuildFile; fileRef = 43B81C1A307EC0010009E2EF /* LICENSE */; };
-		43B81C29307EC0010009E2EF /* background.js in Resources */ = {isa = PBXBuildFile; fileRef = 43B81C1B307EC0010009E2EF /* background.js */; };
-		43B81C2A307EC0010009E2EF /* css in Resources */ = {isa = PBXBuildFile; fileRef = 43B81C1C307EC0010009E2EF /* css */; };
-		43B81C2B307EC0010009E2EF /* images in Resources */ = {isa = PBXBuildFile; fileRef = 43B81C1D307EC0010009E2EF /* images */; };
-		43B81C2C307EC0010009E2EF /* README.md in Resources */ = {isa = PBXBuildFile; fileRef = 43B81C1E307EC0010009E2EF /* README.md */; };
-		43B81C2D307EC0010009E2EF /* manifest-chromium.json in Resources */ = {isa = PBXBuildFile; fileRef = 43B81C1F307EC0010009E2EF /* manifest-chromium.json */; };
-		43B81C2E307EC0010009E2EF /* scripts in Resources */ = {isa = PBXBuildFile; fileRef = 43B81C20307EC0010009E2EF /* scripts */; };
-		43B81C2F307EC0010009E2EF /* manifest.json in Resources */ = {isa = PBXBuildFile; fileRef = 43B81C21307EC0010009E2EF /* manifest.json */; };
-		43B81C30307EC0010009E2EF /* _locales in Resources */ = {isa = PBXBuildFile; fileRef = 43B81C22307EC0010009E2EF /* _locales */; };
-		43B81C31307EC0010009E2EF /* data in Resources */ = {isa = PBXBuildFile; fileRef = 43B81C23307EC0010009E2EF /* data */; };
-		43B81C32307EC0010009E2EF /* pages in Resources */ = {isa = PBXBuildFile; fileRef = 43B81C24307EC0010009E2EF /* pages */; };
-		43B81C33307EC0010009E2EF /* Xcode in Resources */ = {isa = PBXBuildFile; fileRef = 43B81C17307EC0010009E2EF /* Xcode */; };
-		43B81C34307EC0010009E2EF /* manifest-firefox.json in Resources */ = {isa = PBXBuildFile; fileRef = 43B81C18307EC0010009E2EF /* manifest-firefox.json */; };
-		43B81C35307EC0010009E2EF /* favicons in Resources */ = {isa = PBXBuildFile; fileRef = 43B81C19307EC0010009E2EF /* favicons */; };
-		43B81C36307EC0010009E2EF /* LICENSE in Resources */ = {isa = PBXBuildFile; fileRef = 43B81C1A307EC0010009E2EF /* LICENSE */; };
-		43B81C37307EC0010009E2EF /* background.js in Resources */ = {isa = PBXBuildFile; fileRef = 43B81C1B307EC0010009E2EF /* background.js */; };
-		43B81C38307EC0010009E2EF /* css in Resources */ = {isa = PBXBuildFile; fileRef = 43B81C1C307EC0010009E2EF /* css */; };
-		43B81C39307EC0010009E2EF /* images in Resources */ = {isa = PBXBuildFile; fileRef = 43B81C1D307EC0010009E2EF /* images */; };
-		43B81C3A307EC0010009E2EF /* README.md in Resources */ = {isa = PBXBuildFile; fileRef = 43B81C1E307EC0010009E2EF /* README.md */; };
-		43B81C3B307EC0010009E2EF /* manifest-chromium.json in Resources */ = {isa = PBXBuildFile; fileRef = 43B81C1F307EC0010009E2EF /* manifest-chromium.json */; };
-		43B81C3C307EC0010009E2EF /* scripts in Resources */ = {isa = PBXBuildFile; fileRef = 43B81C20307EC0010009E2EF /* scripts */; };
-		43B81C3D307EC0010009E2EF /* manifest.json in Resources */ = {isa = PBXBuildFile; fileRef = 43B81C21307EC0010009E2EF /* manifest.json */; };
-		43B81C3E307EC0010009E2EF /* _locales in Resources */ = {isa = PBXBuildFile; fileRef = 43B81C22307EC0010009E2EF /* _locales */; };
-		43B81C3F307EC0010009E2EF /* data in Resources */ = {isa = PBXBuildFile; fileRef = 43B81C23307EC0010009E2EF /* data */; };
-		43B81C40307EC0010009E2EF /* pages in Resources */ = {isa = PBXBuildFile; fileRef = 43B81C24307EC0010009E2EF /* pages */; };
+		430C9A9C30A9363700DA3ACD /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 430C9A9B30A9363700DA3ACD /* AppDelegate.swift */; };
+		430C9A9E30A9363700DA3ACD /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 430C9A9D30A9363700DA3ACD /* SceneDelegate.swift */; };
+		430C9AA130A9363700DA3ACD /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 430C9A9F30A9363700DA3ACD /* LaunchScreen.storyboard */; };
+		430C9AA430A9363700DA3ACD /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 430C9AA230A9363700DA3ACD /* Main.storyboard */; };
+		430C9AAD30A9363700DA3ACD /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 430C9AAC30A9363700DA3ACD /* AppDelegate.swift */; };
+		430C9AB030A9363700DA3ACD /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 430C9AAE30A9363700DA3ACD /* Main.storyboard */; };
+		430C9AB730A9363700DA3ACD /* Indie Wiki Buddy Extension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 430C9AB630A9363700DA3ACD /* Indie Wiki Buddy Extension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		430C9AC130A9363700DA3ACD /* Indie Wiki Buddy Extension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 430C9AC030A9363700DA3ACD /* Indie Wiki Buddy Extension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		430C9AC630A9363700DA3ACD /* Main.html in Resources */ = {isa = PBXBuildFile; fileRef = 430C9A8B30A9363400DA3ACD /* Main.html */; };
+		430C9AC730A9363700DA3ACD /* Main.html in Resources */ = {isa = PBXBuildFile; fileRef = 430C9A8B30A9363400DA3ACD /* Main.html */; };
+		430C9AC830A9363700DA3ACD /* Icon.png in Resources */ = {isa = PBXBuildFile; fileRef = 430C9A8D30A9363400DA3ACD /* Icon.png */; };
+		430C9AC930A9363700DA3ACD /* Icon.png in Resources */ = {isa = PBXBuildFile; fileRef = 430C9A8D30A9363400DA3ACD /* Icon.png */; };
+		430C9ACA30A9363700DA3ACD /* Style.css in Resources */ = {isa = PBXBuildFile; fileRef = 430C9A8E30A9363400DA3ACD /* Style.css */; };
+		430C9ACB30A9363700DA3ACD /* Style.css in Resources */ = {isa = PBXBuildFile; fileRef = 430C9A8E30A9363400DA3ACD /* Style.css */; };
+		430C9ACC30A9363700DA3ACD /* Script.js in Resources */ = {isa = PBXBuildFile; fileRef = 430C9A8F30A9363400DA3ACD /* Script.js */; };
+		430C9ACD30A9363700DA3ACD /* Script.js in Resources */ = {isa = PBXBuildFile; fileRef = 430C9A8F30A9363400DA3ACD /* Script.js */; };
+		430C9ACE30A9363700DA3ACD /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 430C9A9030A9363400DA3ACD /* ViewController.swift */; };
+		430C9ACF30A9363700DA3ACD /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 430C9A9030A9363400DA3ACD /* ViewController.swift */; };
+		430C9AD030A9363700DA3ACD /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 430C9A9130A9363700DA3ACD /* Assets.xcassets */; };
+		430C9AD130A9363700DA3ACD /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 430C9A9130A9363700DA3ACD /* Assets.xcassets */; };
+		430C9AD230A9363700DA3ACD /* SafariWebExtensionHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 430C9A9330A9363700DA3ACD /* SafariWebExtensionHandler.swift */; };
+		430C9AD330A9363700DA3ACD /* SafariWebExtensionHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 430C9A9330A9363700DA3ACD /* SafariWebExtensionHandler.swift */; };
+		430C9AF330A9363900DA3ACD /* Xcode in Resources */ = {isa = PBXBuildFile; fileRef = 430C9AE530A9363900DA3ACD /* Xcode */; };
+		430C9AF430A9363900DA3ACD /* manifest-firefox.json in Resources */ = {isa = PBXBuildFile; fileRef = 430C9AE630A9363900DA3ACD /* manifest-firefox.json */; };
+		430C9AF530A9363900DA3ACD /* favicons in Resources */ = {isa = PBXBuildFile; fileRef = 430C9AE730A9363900DA3ACD /* favicons */; };
+		430C9AF630A9363900DA3ACD /* LICENSE in Resources */ = {isa = PBXBuildFile; fileRef = 430C9AE830A9363900DA3ACD /* LICENSE */; };
+		430C9AF730A9363900DA3ACD /* background.js in Resources */ = {isa = PBXBuildFile; fileRef = 430C9AE930A9363900DA3ACD /* background.js */; };
+		430C9AF830A9363900DA3ACD /* css in Resources */ = {isa = PBXBuildFile; fileRef = 430C9AEA30A9363900DA3ACD /* css */; };
+		430C9AF930A9363900DA3ACD /* images in Resources */ = {isa = PBXBuildFile; fileRef = 430C9AEB30A9363900DA3ACD /* images */; };
+		430C9AFA30A9363900DA3ACD /* README.md in Resources */ = {isa = PBXBuildFile; fileRef = 430C9AEC30A9363900DA3ACD /* README.md */; };
+		430C9AFB30A9363900DA3ACD /* manifest-chromium.json in Resources */ = {isa = PBXBuildFile; fileRef = 430C9AED30A9363900DA3ACD /* manifest-chromium.json */; };
+		430C9AFC30A9363900DA3ACD /* scripts in Resources */ = {isa = PBXBuildFile; fileRef = 430C9AEE30A9363900DA3ACD /* scripts */; };
+		430C9AFD30A9363900DA3ACD /* manifest.json in Resources */ = {isa = PBXBuildFile; fileRef = 430C9AEF30A9363900DA3ACD /* manifest.json */; };
+		430C9AFE30A9363900DA3ACD /* _locales in Resources */ = {isa = PBXBuildFile; fileRef = 430C9AF030A9363900DA3ACD /* _locales */; };
+		430C9AFF30A9363900DA3ACD /* data in Resources */ = {isa = PBXBuildFile; fileRef = 430C9AF130A9363900DA3ACD /* data */; };
+		430C9B0030A9363900DA3ACD /* pages in Resources */ = {isa = PBXBuildFile; fileRef = 430C9AF230A9363900DA3ACD /* pages */; };
+		430C9B0130A9363900DA3ACD /* Xcode in Resources */ = {isa = PBXBuildFile; fileRef = 430C9AE530A9363900DA3ACD /* Xcode */; };
+		430C9B0230A9363900DA3ACD /* manifest-firefox.json in Resources */ = {isa = PBXBuildFile; fileRef = 430C9AE630A9363900DA3ACD /* manifest-firefox.json */; };
+		430C9B0330A9363900DA3ACD /* favicons in Resources */ = {isa = PBXBuildFile; fileRef = 430C9AE730A9363900DA3ACD /* favicons */; };
+		430C9B0430A9363900DA3ACD /* LICENSE in Resources */ = {isa = PBXBuildFile; fileRef = 430C9AE830A9363900DA3ACD /* LICENSE */; };
+		430C9B0530A9363900DA3ACD /* background.js in Resources */ = {isa = PBXBuildFile; fileRef = 430C9AE930A9363900DA3ACD /* background.js */; };
+		430C9B0630A9363900DA3ACD /* css in Resources */ = {isa = PBXBuildFile; fileRef = 430C9AEA30A9363900DA3ACD /* css */; };
+		430C9B0730A9363900DA3ACD /* images in Resources */ = {isa = PBXBuildFile; fileRef = 430C9AEB30A9363900DA3ACD /* images */; };
+		430C9B0830A9363900DA3ACD /* README.md in Resources */ = {isa = PBXBuildFile; fileRef = 430C9AEC30A9363900DA3ACD /* README.md */; };
+		430C9B0930A9363900DA3ACD /* manifest-chromium.json in Resources */ = {isa = PBXBuildFile; fileRef = 430C9AED30A9363900DA3ACD /* manifest-chromium.json */; };
+		430C9B0A30A9363900DA3ACD /* scripts in Resources */ = {isa = PBXBuildFile; fileRef = 430C9AEE30A9363900DA3ACD /* scripts */; };
+		430C9B0B30A9363900DA3ACD /* manifest.json in Resources */ = {isa = PBXBuildFile; fileRef = 430C9AEF30A9363900DA3ACD /* manifest.json */; };
+		430C9B0C30A9363900DA3ACD /* _locales in Resources */ = {isa = PBXBuildFile; fileRef = 430C9AF030A9363900DA3ACD /* _locales */; };
+		430C9B0D30A9363900DA3ACD /* data in Resources */ = {isa = PBXBuildFile; fileRef = 430C9AF130A9363900DA3ACD /* data */; };
+		430C9B0E30A9363900DA3ACD /* pages in Resources */ = {isa = PBXBuildFile; fileRef = 430C9AF230A9363900DA3ACD /* pages */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
-		43B81BEA307EBFFD0009E2EF /* PBXContainerItemProxy */ = {
+		430C9AB830A9363700DA3ACD /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
-			containerPortal = 43B81BB7307EBFFA0009E2EF /* Project object */;
+			containerPortal = 430C9A8530A9363400DA3ACD /* Project object */;
 			proxyType = 1;
-			remoteGlobalIDString = 43B81BE7307EBFFD0009E2EF;
+			remoteGlobalIDString = 430C9AB530A9363700DA3ACD;
 			remoteInfo = "Indie Wiki Buddy Extension (iOS)";
 		};
-		43B81BF4307EBFFD0009E2EF /* PBXContainerItemProxy */ = {
+		430C9AC230A9363700DA3ACD /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
-			containerPortal = 43B81BB7307EBFFA0009E2EF /* Project object */;
+			containerPortal = 430C9A8530A9363400DA3ACD /* Project object */;
 			proxyType = 1;
-			remoteGlobalIDString = 43B81BF1307EBFFD0009E2EF;
+			remoteGlobalIDString = 430C9ABF30A9363700DA3ACD;
 			remoteInfo = "Indie Wiki Buddy Extension (macOS)";
 		};
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXCopyFilesBuildPhase section */
-		43B81C0B307EBFFD0009E2EF /* Embed Foundation Extensions */ = {
+		430C9AD930A9363700DA3ACD /* Embed Foundation Extensions */ = {
 			isa = PBXCopyFilesBuildPhase;
 			buildActionMask = 2147483647;
 			dstPath = "";
 			dstSubfolderSpec = 13;
 			files = (
-				43B81BE9307EBFFD0009E2EF /* Indie Wiki Buddy Extension.appex in Embed Foundation Extensions */,
+				430C9AB730A9363700DA3ACD /* Indie Wiki Buddy Extension.appex in Embed Foundation Extensions */,
 			);
 			name = "Embed Foundation Extensions";
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		43B81C12307EBFFD0009E2EF /* Embed Foundation Extensions */ = {
+		430C9AE030A9363700DA3ACD /* Embed Foundation Extensions */ = {
 			isa = PBXCopyFilesBuildPhase;
 			buildActionMask = 2147483647;
 			dstPath = "";
 			dstSubfolderSpec = 13;
 			files = (
-				43B81BF3307EBFFD0009E2EF /* Indie Wiki Buddy Extension.appex in Embed Foundation Extensions */,
+				430C9AC130A9363700DA3ACD /* Indie Wiki Buddy Extension.appex in Embed Foundation Extensions */,
 			);
 			name = "Embed Foundation Extensions";
 			runOnlyForDeploymentPostprocessing = 0;
@@ -102,66 +102,66 @@
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
-		43B81BBE307EBFFA0009E2EF /* Base */ = {isa = PBXFileReference; lastKnownFileType = text.html; name = Base; path = Base.lproj/Main.html; sourceTree = "<group>"; };
-		43B81BBF307EBFFA0009E2EF /* Icon.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = Icon.png; sourceTree = "<group>"; };
-		43B81BC0307EBFFA0009E2EF /* Style.css */ = {isa = PBXFileReference; lastKnownFileType = text.css; path = Style.css; sourceTree = "<group>"; };
-		43B81BC1307EBFFA0009E2EF /* Script.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = Script.js; sourceTree = "<group>"; };
-		43B81BC2307EBFFA0009E2EF /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
-		43B81BC3307EBFFD0009E2EF /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
-		43B81BC5307EBFFD0009E2EF /* SafariWebExtensionHandler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SafariWebExtensionHandler.swift; sourceTree = "<group>"; };
-		43B81BCA307EBFFD0009E2EF /* Indie Wiki Buddy.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Indie Wiki Buddy.app"; sourceTree = BUILT_PRODUCTS_DIR; };
-		43B81BCD307EBFFD0009E2EF /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
-		43B81BCF307EBFFD0009E2EF /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
-		43B81BD2307EBFFD0009E2EF /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
-		43B81BD5307EBFFD0009E2EF /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
-		43B81BD7307EBFFD0009E2EF /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
-		43B81BDC307EBFFD0009E2EF /* Indie Wiki Buddy.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Indie Wiki Buddy.app"; sourceTree = BUILT_PRODUCTS_DIR; };
-		43B81BDE307EBFFD0009E2EF /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
-		43B81BE1307EBFFD0009E2EF /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
-		43B81BE3307EBFFD0009E2EF /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
-		43B81BE8307EBFFD0009E2EF /* Indie Wiki Buddy Extension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = "Indie Wiki Buddy Extension.appex"; sourceTree = BUILT_PRODUCTS_DIR; };
-		43B81BED307EBFFD0009E2EF /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
-		43B81BF2307EBFFD0009E2EF /* Indie Wiki Buddy Extension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = "Indie Wiki Buddy Extension.appex"; sourceTree = BUILT_PRODUCTS_DIR; };
-		43B81BF7307EBFFD0009E2EF /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
-		43B81C17307EC0010009E2EF /* Xcode */ = {isa = PBXFileReference; lastKnownFileType = folder; name = Xcode; path = ../..; sourceTree = "<group>"; };
-		43B81C18307EC0010009E2EF /* manifest-firefox.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; name = "manifest-firefox.json"; path = "../../../manifest-firefox.json"; sourceTree = "<group>"; };
-		43B81C19307EC0010009E2EF /* favicons */ = {isa = PBXFileReference; lastKnownFileType = folder; name = favicons; path = ../../../favicons; sourceTree = "<group>"; };
-		43B81C1A307EC0010009E2EF /* LICENSE */ = {isa = PBXFileReference; lastKnownFileType = text; name = LICENSE; path = ../../../LICENSE; sourceTree = "<group>"; };
-		43B81C1B307EC0010009E2EF /* background.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; name = background.js; path = ../../../background.js; sourceTree = "<group>"; };
-		43B81C1C307EC0010009E2EF /* css */ = {isa = PBXFileReference; lastKnownFileType = folder; name = css; path = ../../../css; sourceTree = "<group>"; };
-		43B81C1D307EC0010009E2EF /* images */ = {isa = PBXFileReference; lastKnownFileType = folder; name = images; path = ../../../images; sourceTree = "<group>"; };
-		43B81C1E307EC0010009E2EF /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; name = README.md; path = ../../../README.md; sourceTree = "<group>"; };
-		43B81C1F307EC0010009E2EF /* manifest-chromium.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; name = "manifest-chromium.json"; path = "../../../manifest-chromium.json"; sourceTree = "<group>"; };
-		43B81C20307EC0010009E2EF /* scripts */ = {isa = PBXFileReference; lastKnownFileType = folder; name = scripts; path = ../../../scripts; sourceTree = "<group>"; };
-		43B81C21307EC0010009E2EF /* manifest.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; name = manifest.json; path = ../../../manifest.json; sourceTree = "<group>"; };
-		43B81C22307EC0010009E2EF /* _locales */ = {isa = PBXFileReference; lastKnownFileType = folder; name = _locales; path = ../../../_locales; sourceTree = "<group>"; };
-		43B81C23307EC0010009E2EF /* data */ = {isa = PBXFileReference; lastKnownFileType = folder; name = data; path = ../../../data; sourceTree = "<group>"; };
-		43B81C24307EC0010009E2EF /* pages */ = {isa = PBXFileReference; lastKnownFileType = folder; name = pages; path = ../../../pages; sourceTree = "<group>"; };
+		430C9A8C30A9363400DA3ACD /* Base */ = {isa = PBXFileReference; lastKnownFileType = text.html; name = Base; path = Base.lproj/Main.html; sourceTree = "<group>"; };
+		430C9A8D30A9363400DA3ACD /* Icon.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = Icon.png; sourceTree = "<group>"; };
+		430C9A8E30A9363400DA3ACD /* Style.css */ = {isa = PBXFileReference; lastKnownFileType = text.css; path = Style.css; sourceTree = "<group>"; };
+		430C9A8F30A9363400DA3ACD /* Script.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = Script.js; sourceTree = "<group>"; };
+		430C9A9030A9363400DA3ACD /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		430C9A9130A9363700DA3ACD /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		430C9A9330A9363700DA3ACD /* SafariWebExtensionHandler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SafariWebExtensionHandler.swift; sourceTree = "<group>"; };
+		430C9A9830A9363700DA3ACD /* Indie Wiki Buddy.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Indie Wiki Buddy.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		430C9A9B30A9363700DA3ACD /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		430C9A9D30A9363700DA3ACD /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		430C9AA030A9363700DA3ACD /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		430C9AA330A9363700DA3ACD /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		430C9AA530A9363700DA3ACD /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		430C9AAA30A9363700DA3ACD /* Indie Wiki Buddy.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Indie Wiki Buddy.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		430C9AAC30A9363700DA3ACD /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		430C9AAF30A9363700DA3ACD /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		430C9AB130A9363700DA3ACD /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		430C9AB630A9363700DA3ACD /* Indie Wiki Buddy Extension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = "Indie Wiki Buddy Extension.appex"; sourceTree = BUILT_PRODUCTS_DIR; };
+		430C9ABB30A9363700DA3ACD /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		430C9AC030A9363700DA3ACD /* Indie Wiki Buddy Extension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = "Indie Wiki Buddy Extension.appex"; sourceTree = BUILT_PRODUCTS_DIR; };
+		430C9AC530A9363700DA3ACD /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		430C9AE530A9363900DA3ACD /* Xcode */ = {isa = PBXFileReference; lastKnownFileType = folder; name = Xcode; path = ../..; sourceTree = "<group>"; };
+		430C9AE630A9363900DA3ACD /* manifest-firefox.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; name = "manifest-firefox.json"; path = "../../../manifest-firefox.json"; sourceTree = "<group>"; };
+		430C9AE730A9363900DA3ACD /* favicons */ = {isa = PBXFileReference; lastKnownFileType = folder; name = favicons; path = ../../../favicons; sourceTree = "<group>"; };
+		430C9AE830A9363900DA3ACD /* LICENSE */ = {isa = PBXFileReference; lastKnownFileType = text; name = LICENSE; path = ../../../LICENSE; sourceTree = "<group>"; };
+		430C9AE930A9363900DA3ACD /* background.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; name = background.js; path = ../../../background.js; sourceTree = "<group>"; };
+		430C9AEA30A9363900DA3ACD /* css */ = {isa = PBXFileReference; lastKnownFileType = folder; name = css; path = ../../../css; sourceTree = "<group>"; };
+		430C9AEB30A9363900DA3ACD /* images */ = {isa = PBXFileReference; lastKnownFileType = folder; name = images; path = ../../../images; sourceTree = "<group>"; };
+		430C9AEC30A9363900DA3ACD /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; name = README.md; path = ../../../README.md; sourceTree = "<group>"; };
+		430C9AED30A9363900DA3ACD /* manifest-chromium.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; name = "manifest-chromium.json"; path = "../../../manifest-chromium.json"; sourceTree = "<group>"; };
+		430C9AEE30A9363900DA3ACD /* scripts */ = {isa = PBXFileReference; lastKnownFileType = folder; name = scripts; path = ../../../scripts; sourceTree = "<group>"; };
+		430C9AEF30A9363900DA3ACD /* manifest.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; name = manifest.json; path = ../../../manifest.json; sourceTree = "<group>"; };
+		430C9AF030A9363900DA3ACD /* _locales */ = {isa = PBXFileReference; lastKnownFileType = folder; name = _locales; path = ../../../_locales; sourceTree = "<group>"; };
+		430C9AF130A9363900DA3ACD /* data */ = {isa = PBXFileReference; lastKnownFileType = folder; name = data; path = ../../../data; sourceTree = "<group>"; };
+		430C9AF230A9363900DA3ACD /* pages */ = {isa = PBXFileReference; lastKnownFileType = folder; name = pages; path = ../../../pages; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
-		43B81BC7307EBFFD0009E2EF /* Frameworks */ = {
+		430C9A9530A9363700DA3ACD /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		43B81BD9307EBFFD0009E2EF /* Frameworks */ = {
+		430C9AA730A9363700DA3ACD /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		43B81BE5307EBFFD0009E2EF /* Frameworks */ = {
+		430C9AB330A9363700DA3ACD /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		43B81BEF307EBFFD0009E2EF /* Frameworks */ = {
+		430C9ABD30A9363700DA3ACD /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -171,115 +171,115 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
-		43B81BB6307EBFFA0009E2EF = {
+		430C9A8430A9363300DA3ACD = {
 			isa = PBXGroup;
 			children = (
-				43B81BBB307EBFFA0009E2EF /* Shared (App) */,
-				43B81BC4307EBFFD0009E2EF /* Shared (Extension) */,
-				43B81BCC307EBFFD0009E2EF /* iOS (App) */,
-				43B81BDD307EBFFD0009E2EF /* macOS (App) */,
-				43B81BEC307EBFFD0009E2EF /* iOS (Extension) */,
-				43B81BF6307EBFFD0009E2EF /* macOS (Extension) */,
-				43B81BCB307EBFFD0009E2EF /* Products */,
+				430C9A8930A9363400DA3ACD /* Shared (App) */,
+				430C9A9230A9363700DA3ACD /* Shared (Extension) */,
+				430C9A9A30A9363700DA3ACD /* iOS (App) */,
+				430C9AAB30A9363700DA3ACD /* macOS (App) */,
+				430C9ABA30A9363700DA3ACD /* iOS (Extension) */,
+				430C9AC430A9363700DA3ACD /* macOS (Extension) */,
+				430C9A9930A9363700DA3ACD /* Products */,
 			);
 			sourceTree = "<group>";
 		};
-		43B81BBB307EBFFA0009E2EF /* Shared (App) */ = {
+		430C9A8930A9363400DA3ACD /* Shared (App) */ = {
 			isa = PBXGroup;
 			children = (
-				43B81BC2307EBFFA0009E2EF /* ViewController.swift */,
-				43B81BC3307EBFFD0009E2EF /* Assets.xcassets */,
-				43B81BBC307EBFFA0009E2EF /* Resources */,
+				430C9A9030A9363400DA3ACD /* ViewController.swift */,
+				430C9A9130A9363700DA3ACD /* Assets.xcassets */,
+				430C9A8A30A9363400DA3ACD /* Resources */,
 			);
 			path = "Shared (App)";
 			sourceTree = "<group>";
 		};
-		43B81BBC307EBFFA0009E2EF /* Resources */ = {
+		430C9A8A30A9363400DA3ACD /* Resources */ = {
 			isa = PBXGroup;
 			children = (
-				43B81BBD307EBFFA0009E2EF /* Main.html */,
-				43B81BBF307EBFFA0009E2EF /* Icon.png */,
-				43B81BC0307EBFFA0009E2EF /* Style.css */,
-				43B81BC1307EBFFA0009E2EF /* Script.js */,
+				430C9A8B30A9363400DA3ACD /* Main.html */,
+				430C9A8D30A9363400DA3ACD /* Icon.png */,
+				430C9A8E30A9363400DA3ACD /* Style.css */,
+				430C9A8F30A9363400DA3ACD /* Script.js */,
 			);
 			path = Resources;
 			sourceTree = "<group>";
 		};
-		43B81BC4307EBFFD0009E2EF /* Shared (Extension) */ = {
+		430C9A9230A9363700DA3ACD /* Shared (Extension) */ = {
 			isa = PBXGroup;
 			children = (
-				43B81C16307EC0010009E2EF /* Resources */,
-				43B81BC5307EBFFD0009E2EF /* SafariWebExtensionHandler.swift */,
+				430C9AE430A9363900DA3ACD /* Resources */,
+				430C9A9330A9363700DA3ACD /* SafariWebExtensionHandler.swift */,
 			);
 			path = "Shared (Extension)";
 			sourceTree = "<group>";
 		};
-		43B81BCB307EBFFD0009E2EF /* Products */ = {
+		430C9A9930A9363700DA3ACD /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				43B81BCA307EBFFD0009E2EF /* Indie Wiki Buddy.app */,
-				43B81BDC307EBFFD0009E2EF /* Indie Wiki Buddy.app */,
-				43B81BE8307EBFFD0009E2EF /* Indie Wiki Buddy Extension.appex */,
-				43B81BF2307EBFFD0009E2EF /* Indie Wiki Buddy Extension.appex */,
+				430C9A9830A9363700DA3ACD /* Indie Wiki Buddy.app */,
+				430C9AAA30A9363700DA3ACD /* Indie Wiki Buddy.app */,
+				430C9AB630A9363700DA3ACD /* Indie Wiki Buddy Extension.appex */,
+				430C9AC030A9363700DA3ACD /* Indie Wiki Buddy Extension.appex */,
 			);
 			name = Products;
 			sourceTree = "<group>";
 		};
-		43B81BCC307EBFFD0009E2EF /* iOS (App) */ = {
+		430C9A9A30A9363700DA3ACD /* iOS (App) */ = {
 			isa = PBXGroup;
 			children = (
-				43B81BCD307EBFFD0009E2EF /* AppDelegate.swift */,
-				43B81BCF307EBFFD0009E2EF /* SceneDelegate.swift */,
-				43B81BD1307EBFFD0009E2EF /* LaunchScreen.storyboard */,
-				43B81BD4307EBFFD0009E2EF /* Main.storyboard */,
-				43B81BD7307EBFFD0009E2EF /* Info.plist */,
+				430C9A9B30A9363700DA3ACD /* AppDelegate.swift */,
+				430C9A9D30A9363700DA3ACD /* SceneDelegate.swift */,
+				430C9A9F30A9363700DA3ACD /* LaunchScreen.storyboard */,
+				430C9AA230A9363700DA3ACD /* Main.storyboard */,
+				430C9AA530A9363700DA3ACD /* Info.plist */,
 			);
 			path = "iOS (App)";
 			sourceTree = "<group>";
 		};
-		43B81BDD307EBFFD0009E2EF /* macOS (App) */ = {
+		430C9AAB30A9363700DA3ACD /* macOS (App) */ = {
 			isa = PBXGroup;
 			children = (
-				43B81BDE307EBFFD0009E2EF /* AppDelegate.swift */,
-				43B81BE0307EBFFD0009E2EF /* Main.storyboard */,
-				43B81BE3307EBFFD0009E2EF /* Info.plist */,
+				430C9AAC30A9363700DA3ACD /* AppDelegate.swift */,
+				430C9AAE30A9363700DA3ACD /* Main.storyboard */,
+				430C9AB130A9363700DA3ACD /* Info.plist */,
 			);
 			path = "macOS (App)";
 			sourceTree = "<group>";
 		};
-		43B81BEC307EBFFD0009E2EF /* iOS (Extension) */ = {
+		430C9ABA30A9363700DA3ACD /* iOS (Extension) */ = {
 			isa = PBXGroup;
 			children = (
-				43B81BED307EBFFD0009E2EF /* Info.plist */,
+				430C9ABB30A9363700DA3ACD /* Info.plist */,
 			);
 			path = "iOS (Extension)";
 			sourceTree = "<group>";
 		};
-		43B81BF6307EBFFD0009E2EF /* macOS (Extension) */ = {
+		430C9AC430A9363700DA3ACD /* macOS (Extension) */ = {
 			isa = PBXGroup;
 			children = (
-				43B81BF7307EBFFD0009E2EF /* Info.plist */,
+				430C9AC530A9363700DA3ACD /* Info.plist */,
 			);
 			path = "macOS (Extension)";
 			sourceTree = "<group>";
 		};
-		43B81C16307EC0010009E2EF /* Resources */ = {
+		430C9AE430A9363900DA3ACD /* Resources */ = {
 			isa = PBXGroup;
 			children = (
-				43B81C17307EC0010009E2EF /* Xcode */,
-				43B81C18307EC0010009E2EF /* manifest-firefox.json */,
-				43B81C19307EC0010009E2EF /* favicons */,
-				43B81C1A307EC0010009E2EF /* LICENSE */,
-				43B81C1B307EC0010009E2EF /* background.js */,
-				43B81C1C307EC0010009E2EF /* css */,
-				43B81C1D307EC0010009E2EF /* images */,
-				43B81C1E307EC0010009E2EF /* README.md */,
-				43B81C1F307EC0010009E2EF /* manifest-chromium.json */,
-				43B81C20307EC0010009E2EF /* scripts */,
-				43B81C21307EC0010009E2EF /* manifest.json */,
-				43B81C22307EC0010009E2EF /* _locales */,
-				43B81C23307EC0010009E2EF /* data */,
-				43B81C24307EC0010009E2EF /* pages */,
+				430C9AE530A9363900DA3ACD /* Xcode */,
+				430C9AE630A9363900DA3ACD /* manifest-firefox.json */,
+				430C9AE730A9363900DA3ACD /* favicons */,
+				430C9AE830A9363900DA3ACD /* LICENSE */,
+				430C9AE930A9363900DA3ACD /* background.js */,
+				430C9AEA30A9363900DA3ACD /* css */,
+				430C9AEB30A9363900DA3ACD /* images */,
+				430C9AEC30A9363900DA3ACD /* README.md */,
+				430C9AED30A9363900DA3ACD /* manifest-chromium.json */,
+				430C9AEE30A9363900DA3ACD /* scripts */,
+				430C9AEF30A9363900DA3ACD /* manifest.json */,
+				430C9AF030A9363900DA3ACD /* _locales */,
+				430C9AF130A9363900DA3ACD /* data */,
+				430C9AF230A9363900DA3ACD /* pages */,
 			);
 			name = Resources;
 			path = "Shared (Extension)";
@@ -288,55 +288,55 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		43B81BC9307EBFFD0009E2EF /* Indie Wiki Buddy (iOS) */ = {
+		430C9A9730A9363700DA3ACD /* Indie Wiki Buddy (iOS) */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 43B81C0C307EBFFD0009E2EF /* Build configuration list for PBXNativeTarget "Indie Wiki Buddy (iOS)" */;
+			buildConfigurationList = 430C9ADA30A9363700DA3ACD /* Build configuration list for PBXNativeTarget "Indie Wiki Buddy (iOS)" */;
 			buildPhases = (
-				43B81BC6307EBFFD0009E2EF /* Sources */,
-				43B81BC7307EBFFD0009E2EF /* Frameworks */,
-				43B81BC8307EBFFD0009E2EF /* Resources */,
-				43B81C0B307EBFFD0009E2EF /* Embed Foundation Extensions */,
+				430C9A9430A9363700DA3ACD /* Sources */,
+				430C9A9530A9363700DA3ACD /* Frameworks */,
+				430C9A9630A9363700DA3ACD /* Resources */,
+				430C9AD930A9363700DA3ACD /* Embed Foundation Extensions */,
 			);
 			buildRules = (
 			);
 			dependencies = (
-				43B81BEB307EBFFD0009E2EF /* PBXTargetDependency */,
+				430C9AB930A9363700DA3ACD /* PBXTargetDependency */,
 			);
 			name = "Indie Wiki Buddy (iOS)";
 			packageProductDependencies = (
 			);
 			productName = "Indie Wiki Buddy (iOS)";
-			productReference = 43B81BCA307EBFFD0009E2EF /* Indie Wiki Buddy.app */;
+			productReference = 430C9A9830A9363700DA3ACD /* Indie Wiki Buddy.app */;
 			productType = "com.apple.product-type.application";
 		};
-		43B81BDB307EBFFD0009E2EF /* Indie Wiki Buddy (macOS) */ = {
+		430C9AA930A9363700DA3ACD /* Indie Wiki Buddy (macOS) */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 43B81C13307EBFFD0009E2EF /* Build configuration list for PBXNativeTarget "Indie Wiki Buddy (macOS)" */;
+			buildConfigurationList = 430C9AE130A9363700DA3ACD /* Build configuration list for PBXNativeTarget "Indie Wiki Buddy (macOS)" */;
 			buildPhases = (
-				43B81BD8307EBFFD0009E2EF /* Sources */,
-				43B81BD9307EBFFD0009E2EF /* Frameworks */,
-				43B81BDA307EBFFD0009E2EF /* Resources */,
-				43B81C12307EBFFD0009E2EF /* Embed Foundation Extensions */,
+				430C9AA630A9363700DA3ACD /* Sources */,
+				430C9AA730A9363700DA3ACD /* Frameworks */,
+				430C9AA830A9363700DA3ACD /* Resources */,
+				430C9AE030A9363700DA3ACD /* Embed Foundation Extensions */,
 			);
 			buildRules = (
 			);
 			dependencies = (
-				43B81BF5307EBFFD0009E2EF /* PBXTargetDependency */,
+				430C9AC330A9363700DA3ACD /* PBXTargetDependency */,
 			);
 			name = "Indie Wiki Buddy (macOS)";
 			packageProductDependencies = (
 			);
 			productName = "Indie Wiki Buddy (macOS)";
-			productReference = 43B81BDC307EBFFD0009E2EF /* Indie Wiki Buddy.app */;
+			productReference = 430C9AAA30A9363700DA3ACD /* Indie Wiki Buddy.app */;
 			productType = "com.apple.product-type.application";
 		};
-		43B81BE7307EBFFD0009E2EF /* Indie Wiki Buddy Extension (iOS) */ = {
+		430C9AB530A9363700DA3ACD /* Indie Wiki Buddy Extension (iOS) */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 43B81C08307EBFFD0009E2EF /* Build configuration list for PBXNativeTarget "Indie Wiki Buddy Extension (iOS)" */;
+			buildConfigurationList = 430C9AD630A9363700DA3ACD /* Build configuration list for PBXNativeTarget "Indie Wiki Buddy Extension (iOS)" */;
 			buildPhases = (
-				43B81BE4307EBFFD0009E2EF /* Sources */,
-				43B81BE5307EBFFD0009E2EF /* Frameworks */,
-				43B81BE6307EBFFD0009E2EF /* Resources */,
+				430C9AB230A9363700DA3ACD /* Sources */,
+				430C9AB330A9363700DA3ACD /* Frameworks */,
+				430C9AB430A9363700DA3ACD /* Resources */,
 			);
 			buildRules = (
 			);
@@ -346,16 +346,16 @@
 			packageProductDependencies = (
 			);
 			productName = "Indie Wiki Buddy Extension (iOS)";
-			productReference = 43B81BE8307EBFFD0009E2EF /* Indie Wiki Buddy Extension.appex */;
+			productReference = 430C9AB630A9363700DA3ACD /* Indie Wiki Buddy Extension.appex */;
 			productType = "com.apple.product-type.app-extension";
 		};
-		43B81BF1307EBFFD0009E2EF /* Indie Wiki Buddy Extension (macOS) */ = {
+		430C9ABF30A9363700DA3ACD /* Indie Wiki Buddy Extension (macOS) */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 43B81C0F307EBFFD0009E2EF /* Build configuration list for PBXNativeTarget "Indie Wiki Buddy Extension (macOS)" */;
+			buildConfigurationList = 430C9ADD30A9363700DA3ACD /* Build configuration list for PBXNativeTarget "Indie Wiki Buddy Extension (macOS)" */;
 			buildPhases = (
-				43B81BEE307EBFFD0009E2EF /* Sources */,
-				43B81BEF307EBFFD0009E2EF /* Frameworks */,
-				43B81BF0307EBFFD0009E2EF /* Resources */,
+				430C9ABC30A9363700DA3ACD /* Sources */,
+				430C9ABD30A9363700DA3ACD /* Frameworks */,
+				430C9ABE30A9363700DA3ACD /* Resources */,
 			);
 			buildRules = (
 			);
@@ -365,207 +365,207 @@
 			packageProductDependencies = (
 			);
 			productName = "Indie Wiki Buddy Extension (macOS)";
-			productReference = 43B81BF2307EBFFD0009E2EF /* Indie Wiki Buddy Extension.appex */;
+			productReference = 430C9AC030A9363700DA3ACD /* Indie Wiki Buddy Extension.appex */;
 			productType = "com.apple.product-type.app-extension";
 		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
-		43B81BB7307EBFFA0009E2EF /* Project object */ = {
+		430C9A8530A9363400DA3ACD /* Project object */ = {
 			isa = PBXProject;
 			attributes = {
 				BuildIndependentTargetsInParallel = 1;
 				LastSwiftUpdateCheck = 2660;
 				LastUpgradeCheck = 2660;
 				TargetAttributes = {
-					43B81BC9307EBFFD0009E2EF = {
+					430C9A9730A9363700DA3ACD = {
 						CreatedOnToolsVersion = 26.6;
 					};
-					43B81BDB307EBFFD0009E2EF = {
+					430C9AA930A9363700DA3ACD = {
 						CreatedOnToolsVersion = 26.6;
 					};
-					43B81BE7307EBFFD0009E2EF = {
+					430C9AB530A9363700DA3ACD = {
 						CreatedOnToolsVersion = 26.6;
 					};
-					43B81BF1307EBFFD0009E2EF = {
+					430C9ABF30A9363700DA3ACD = {
 						CreatedOnToolsVersion = 26.6;
 					};
 				};
 			};
-			buildConfigurationList = 43B81BBA307EBFFA0009E2EF /* Build configuration list for PBXProject "Indie Wiki Buddy" */;
+			buildConfigurationList = 430C9A8830A9363400DA3ACD /* Build configuration list for PBXProject "Indie Wiki Buddy" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
 				en,
 				Base,
 			);
-			mainGroup = 43B81BB6307EBFFA0009E2EF;
+			mainGroup = 430C9A8430A9363300DA3ACD;
 			minimizedProjectReferenceProxies = 1;
 			preferredProjectObjectVersion = 77;
-			productRefGroup = 43B81BCB307EBFFD0009E2EF /* Products */;
+			productRefGroup = 430C9A9930A9363700DA3ACD /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				43B81BC9307EBFFD0009E2EF /* Indie Wiki Buddy (iOS) */,
-				43B81BDB307EBFFD0009E2EF /* Indie Wiki Buddy (macOS) */,
-				43B81BE7307EBFFD0009E2EF /* Indie Wiki Buddy Extension (iOS) */,
-				43B81BF1307EBFFD0009E2EF /* Indie Wiki Buddy Extension (macOS) */,
+				430C9A9730A9363700DA3ACD /* Indie Wiki Buddy (iOS) */,
+				430C9AA930A9363700DA3ACD /* Indie Wiki Buddy (macOS) */,
+				430C9AB530A9363700DA3ACD /* Indie Wiki Buddy Extension (iOS) */,
+				430C9ABF30A9363700DA3ACD /* Indie Wiki Buddy Extension (macOS) */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
-		43B81BC8307EBFFD0009E2EF /* Resources */ = {
+		430C9A9630A9363700DA3ACD /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				43B81BFA307EBFFD0009E2EF /* Icon.png in Resources */,
-				43B81BD3307EBFFD0009E2EF /* LaunchScreen.storyboard in Resources */,
-				43B81BF8307EBFFD0009E2EF /* Main.html in Resources */,
-				43B81BFE307EBFFD0009E2EF /* Script.js in Resources */,
-				43B81C02307EBFFD0009E2EF /* Assets.xcassets in Resources */,
-				43B81BD6307EBFFD0009E2EF /* Main.storyboard in Resources */,
-				43B81BFC307EBFFD0009E2EF /* Style.css in Resources */,
+				430C9AC830A9363700DA3ACD /* Icon.png in Resources */,
+				430C9AA130A9363700DA3ACD /* LaunchScreen.storyboard in Resources */,
+				430C9AC630A9363700DA3ACD /* Main.html in Resources */,
+				430C9ACC30A9363700DA3ACD /* Script.js in Resources */,
+				430C9AD030A9363700DA3ACD /* Assets.xcassets in Resources */,
+				430C9AA430A9363700DA3ACD /* Main.storyboard in Resources */,
+				430C9ACA30A9363700DA3ACD /* Style.css in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		43B81BDA307EBFFD0009E2EF /* Resources */ = {
+		430C9AA830A9363700DA3ACD /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				43B81BFB307EBFFD0009E2EF /* Icon.png in Resources */,
-				43B81BFD307EBFFD0009E2EF /* Style.css in Resources */,
-				43B81BE2307EBFFD0009E2EF /* Main.storyboard in Resources */,
-				43B81BFF307EBFFD0009E2EF /* Script.js in Resources */,
-				43B81C03307EBFFD0009E2EF /* Assets.xcassets in Resources */,
-				43B81BF9307EBFFD0009E2EF /* Main.html in Resources */,
+				430C9AC930A9363700DA3ACD /* Icon.png in Resources */,
+				430C9ACB30A9363700DA3ACD /* Style.css in Resources */,
+				430C9AB030A9363700DA3ACD /* Main.storyboard in Resources */,
+				430C9ACD30A9363700DA3ACD /* Script.js in Resources */,
+				430C9AD130A9363700DA3ACD /* Assets.xcassets in Resources */,
+				430C9AC730A9363700DA3ACD /* Main.html in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		43B81BE6307EBFFD0009E2EF /* Resources */ = {
+		430C9AB430A9363700DA3ACD /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				43B81C38307EC0010009E2EF /* css in Resources */,
-				43B81C40307EC0010009E2EF /* pages in Resources */,
-				43B81C34307EC0010009E2EF /* manifest-firefox.json in Resources */,
-				43B81C33307EC0010009E2EF /* Xcode in Resources */,
-				43B81C3F307EC0010009E2EF /* data in Resources */,
-				43B81C3C307EC0010009E2EF /* scripts in Resources */,
-				43B81C36307EC0010009E2EF /* LICENSE in Resources */,
-				43B81C3D307EC0010009E2EF /* manifest.json in Resources */,
-				43B81C3E307EC0010009E2EF /* _locales in Resources */,
-				43B81C3B307EC0010009E2EF /* manifest-chromium.json in Resources */,
-				43B81C35307EC0010009E2EF /* favicons in Resources */,
-				43B81C39307EC0010009E2EF /* images in Resources */,
-				43B81C3A307EC0010009E2EF /* README.md in Resources */,
-				43B81C37307EC0010009E2EF /* background.js in Resources */,
+				430C9B0630A9363900DA3ACD /* css in Resources */,
+				430C9B0E30A9363900DA3ACD /* pages in Resources */,
+				430C9B0230A9363900DA3ACD /* manifest-firefox.json in Resources */,
+				430C9B0130A9363900DA3ACD /* Xcode in Resources */,
+				430C9B0D30A9363900DA3ACD /* data in Resources */,
+				430C9B0A30A9363900DA3ACD /* scripts in Resources */,
+				430C9B0430A9363900DA3ACD /* LICENSE in Resources */,
+				430C9B0B30A9363900DA3ACD /* manifest.json in Resources */,
+				430C9B0C30A9363900DA3ACD /* _locales in Resources */,
+				430C9B0930A9363900DA3ACD /* manifest-chromium.json in Resources */,
+				430C9B0330A9363900DA3ACD /* favicons in Resources */,
+				430C9B0730A9363900DA3ACD /* images in Resources */,
+				430C9B0830A9363900DA3ACD /* README.md in Resources */,
+				430C9B0530A9363900DA3ACD /* background.js in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		43B81BF0307EBFFD0009E2EF /* Resources */ = {
+		430C9ABE30A9363700DA3ACD /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				43B81C2A307EC0010009E2EF /* css in Resources */,
-				43B81C32307EC0010009E2EF /* pages in Resources */,
-				43B81C26307EC0010009E2EF /* manifest-firefox.json in Resources */,
-				43B81C25307EC0010009E2EF /* Xcode in Resources */,
-				43B81C31307EC0010009E2EF /* data in Resources */,
-				43B81C2E307EC0010009E2EF /* scripts in Resources */,
-				43B81C28307EC0010009E2EF /* LICENSE in Resources */,
-				43B81C2F307EC0010009E2EF /* manifest.json in Resources */,
-				43B81C30307EC0010009E2EF /* _locales in Resources */,
-				43B81C2D307EC0010009E2EF /* manifest-chromium.json in Resources */,
-				43B81C27307EC0010009E2EF /* favicons in Resources */,
-				43B81C2B307EC0010009E2EF /* images in Resources */,
-				43B81C2C307EC0010009E2EF /* README.md in Resources */,
-				43B81C29307EC0010009E2EF /* background.js in Resources */,
+				430C9AF830A9363900DA3ACD /* css in Resources */,
+				430C9B0030A9363900DA3ACD /* pages in Resources */,
+				430C9AF430A9363900DA3ACD /* manifest-firefox.json in Resources */,
+				430C9AF330A9363900DA3ACD /* Xcode in Resources */,
+				430C9AFF30A9363900DA3ACD /* data in Resources */,
+				430C9AFC30A9363900DA3ACD /* scripts in Resources */,
+				430C9AF630A9363900DA3ACD /* LICENSE in Resources */,
+				430C9AFD30A9363900DA3ACD /* manifest.json in Resources */,
+				430C9AFE30A9363900DA3ACD /* _locales in Resources */,
+				430C9AFB30A9363900DA3ACD /* manifest-chromium.json in Resources */,
+				430C9AF530A9363900DA3ACD /* favicons in Resources */,
+				430C9AF930A9363900DA3ACD /* images in Resources */,
+				430C9AFA30A9363900DA3ACD /* README.md in Resources */,
+				430C9AF730A9363900DA3ACD /* background.js in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
-		43B81BC6307EBFFD0009E2EF /* Sources */ = {
+		430C9A9430A9363700DA3ACD /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				43B81C00307EBFFD0009E2EF /* ViewController.swift in Sources */,
-				43B81BCE307EBFFD0009E2EF /* AppDelegate.swift in Sources */,
-				43B81BD0307EBFFD0009E2EF /* SceneDelegate.swift in Sources */,
+				430C9ACE30A9363700DA3ACD /* ViewController.swift in Sources */,
+				430C9A9C30A9363700DA3ACD /* AppDelegate.swift in Sources */,
+				430C9A9E30A9363700DA3ACD /* SceneDelegate.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		43B81BD8307EBFFD0009E2EF /* Sources */ = {
+		430C9AA630A9363700DA3ACD /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				43B81C01307EBFFD0009E2EF /* ViewController.swift in Sources */,
-				43B81BDF307EBFFD0009E2EF /* AppDelegate.swift in Sources */,
+				430C9ACF30A9363700DA3ACD /* ViewController.swift in Sources */,
+				430C9AAD30A9363700DA3ACD /* AppDelegate.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		43B81BE4307EBFFD0009E2EF /* Sources */ = {
+		430C9AB230A9363700DA3ACD /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				43B81C04307EBFFD0009E2EF /* SafariWebExtensionHandler.swift in Sources */,
+				430C9AD230A9363700DA3ACD /* SafariWebExtensionHandler.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		43B81BEE307EBFFD0009E2EF /* Sources */ = {
+		430C9ABC30A9363700DA3ACD /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				43B81C05307EBFFD0009E2EF /* SafariWebExtensionHandler.swift in Sources */,
+				430C9AD330A9363700DA3ACD /* SafariWebExtensionHandler.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
-		43B81BEB307EBFFD0009E2EF /* PBXTargetDependency */ = {
+		430C9AB930A9363700DA3ACD /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			target = 43B81BE7307EBFFD0009E2EF /* Indie Wiki Buddy Extension (iOS) */;
-			targetProxy = 43B81BEA307EBFFD0009E2EF /* PBXContainerItemProxy */;
+			target = 430C9AB530A9363700DA3ACD /* Indie Wiki Buddy Extension (iOS) */;
+			targetProxy = 430C9AB830A9363700DA3ACD /* PBXContainerItemProxy */;
 		};
-		43B81BF5307EBFFD0009E2EF /* PBXTargetDependency */ = {
+		430C9AC330A9363700DA3ACD /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			target = 43B81BF1307EBFFD0009E2EF /* Indie Wiki Buddy Extension (macOS) */;
-			targetProxy = 43B81BF4307EBFFD0009E2EF /* PBXContainerItemProxy */;
+			target = 430C9ABF30A9363700DA3ACD /* Indie Wiki Buddy Extension (macOS) */;
+			targetProxy = 430C9AC230A9363700DA3ACD /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
 
 /* Begin PBXVariantGroup section */
-		43B81BBD307EBFFA0009E2EF /* Main.html */ = {
+		430C9A8B30A9363400DA3ACD /* Main.html */ = {
 			isa = PBXVariantGroup;
 			children = (
-				43B81BBE307EBFFA0009E2EF /* Base */,
+				430C9A8C30A9363400DA3ACD /* Base */,
 			);
 			name = Main.html;
 			sourceTree = "<group>";
 		};
-		43B81BD1307EBFFD0009E2EF /* LaunchScreen.storyboard */ = {
+		430C9A9F30A9363700DA3ACD /* LaunchScreen.storyboard */ = {
 			isa = PBXVariantGroup;
 			children = (
-				43B81BD2307EBFFD0009E2EF /* Base */,
+				430C9AA030A9363700DA3ACD /* Base */,
 			);
 			name = LaunchScreen.storyboard;
 			sourceTree = "<group>";
 		};
-		43B81BD4307EBFFD0009E2EF /* Main.storyboard */ = {
+		430C9AA230A9363700DA3ACD /* Main.storyboard */ = {
 			isa = PBXVariantGroup;
 			children = (
-				43B81BD5307EBFFD0009E2EF /* Base */,
+				430C9AA330A9363700DA3ACD /* Base */,
 			);
 			name = Main.storyboard;
 			sourceTree = "<group>";
 		};
-		43B81BE0307EBFFD0009E2EF /* Main.storyboard */ = {
+		430C9AAE30A9363700DA3ACD /* Main.storyboard */ = {
 			isa = PBXVariantGroup;
 			children = (
-				43B81BE1307EBFFD0009E2EF /* Base */,
+				430C9AAF30A9363700DA3ACD /* Base */,
 			);
 			name = Main.storyboard;
 			sourceTree = "<group>";
@@ -573,7 +573,7 @@
 /* End PBXVariantGroup section */
 
 /* Begin XCBuildConfiguration section */
-		43B81C06307EBFFD0009E2EF /* Debug */ = {
+		430C9AD430A9363700DA3ACD /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
@@ -634,7 +634,7 @@
 			};
 			name = Debug;
 		};
-		43B81C07307EBFFD0009E2EF /* Release */ = {
+		430C9AD530A9363700DA3ACD /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
@@ -687,7 +687,7 @@
 			};
 			name = Release;
 		};
-		43B81C09307EBFFD0009E2EF /* Debug */ = {
+		430C9AD730A9363700DA3ACD /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				CODE_SIGN_STYLE = Automatic;
@@ -720,7 +720,7 @@
 			};
 			name = Debug;
 		};
-		43B81C0A307EBFFD0009E2EF /* Release */ = {
+		430C9AD830A9363700DA3ACD /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				CODE_SIGN_STYLE = Automatic;
@@ -754,7 +754,7 @@
 			};
 			name = Release;
 		};
-		43B81C0D307EBFFD0009E2EF /* Debug */ = {
+		430C9ADB30A9363700DA3ACD /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
@@ -794,7 +794,7 @@
 			};
 			name = Debug;
 		};
-		43B81C0E307EBFFD0009E2EF /* Release */ = {
+		430C9ADC30A9363700DA3ACD /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
@@ -835,7 +835,7 @@
 			};
 			name = Release;
 		};
-		43B81C10307EBFFD0009E2EF /* Debug */ = {
+		430C9ADE30A9363700DA3ACD /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				CODE_SIGN_STYLE = Automatic;
@@ -870,7 +870,7 @@
 			};
 			name = Debug;
 		};
-		43B81C11307EBFFD0009E2EF /* Release */ = {
+		430C9ADF30A9363700DA3ACD /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				CODE_SIGN_STYLE = Automatic;
@@ -905,7 +905,7 @@
 			};
 			name = Release;
 		};
-		43B81C14307EBFFD0009E2EF /* Debug */ = {
+		430C9AE230A9363700DA3ACD /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
@@ -946,7 +946,7 @@
 			};
 			name = Debug;
 		};
-		43B81C15307EBFFD0009E2EF /* Release */ = {
+		430C9AE330A9363700DA3ACD /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
@@ -990,52 +990,52 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		43B81BBA307EBFFA0009E2EF /* Build configuration list for PBXProject "Indie Wiki Buddy" */ = {
+		430C9A8830A9363400DA3ACD /* Build configuration list for PBXProject "Indie Wiki Buddy" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				43B81C06307EBFFD0009E2EF /* Debug */,
-				43B81C07307EBFFD0009E2EF /* Release */,
+				430C9AD430A9363700DA3ACD /* Debug */,
+				430C9AD530A9363700DA3ACD /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		43B81C08307EBFFD0009E2EF /* Build configuration list for PBXNativeTarget "Indie Wiki Buddy Extension (iOS)" */ = {
+		430C9AD630A9363700DA3ACD /* Build configuration list for PBXNativeTarget "Indie Wiki Buddy Extension (iOS)" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				43B81C09307EBFFD0009E2EF /* Debug */,
-				43B81C0A307EBFFD0009E2EF /* Release */,
+				430C9AD730A9363700DA3ACD /* Debug */,
+				430C9AD830A9363700DA3ACD /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		43B81C0C307EBFFD0009E2EF /* Build configuration list for PBXNativeTarget "Indie Wiki Buddy (iOS)" */ = {
+		430C9ADA30A9363700DA3ACD /* Build configuration list for PBXNativeTarget "Indie Wiki Buddy (iOS)" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				43B81C0D307EBFFD0009E2EF /* Debug */,
-				43B81C0E307EBFFD0009E2EF /* Release */,
+				430C9ADB30A9363700DA3ACD /* Debug */,
+				430C9ADC30A9363700DA3ACD /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		43B81C0F307EBFFD0009E2EF /* Build configuration list for PBXNativeTarget "Indie Wiki Buddy Extension (macOS)" */ = {
+		430C9ADD30A9363700DA3ACD /* Build configuration list for PBXNativeTarget "Indie Wiki Buddy Extension (macOS)" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				43B81C10307EBFFD0009E2EF /* Debug */,
-				43B81C11307EBFFD0009E2EF /* Release */,
+				430C9ADE30A9363700DA3ACD /* Debug */,
+				430C9ADF30A9363700DA3ACD /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		43B81C13307EBFFD0009E2EF /* Build configuration list for PBXNativeTarget "Indie Wiki Buddy (macOS)" */ = {
+		430C9AE130A9363700DA3ACD /* Build configuration list for PBXNativeTarget "Indie Wiki Buddy (macOS)" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				43B81C14307EBFFD0009E2EF /* Debug */,
-				43B81C15307EBFFD0009E2EF /* Release */,
+				430C9AE230A9363700DA3ACD /* Debug */,
+				430C9AE330A9363700DA3ACD /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
 	};
-	rootObject = 43B81BB7307EBFFA0009E2EF /* Project object */;
+	rootObject = 430C9A8530A9363400DA3ACD /* Project object */;
 }
