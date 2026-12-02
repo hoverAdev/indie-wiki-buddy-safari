@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "generated": "2026-11-12T01:20:24+00:00",
-  "commit": "3b7297c50e67fa8e998e72ed07dc352b724b9387",
-  "count": 864,
+  "generated": "2026-11-30T06:22:38+00:00",
+  "commit": "4fe39111f28cafa6af92d5f9d71908fe2f3fce50",
+  "count": 875,
   "sites": [
     {
       "id": "ca-detectiuconan",
@@ -1634,6 +1634,26 @@
       "destination_platform": "mediawiki",
       "destination_icon": "azurlanewiki.png",
       "destination_main_page": "Azur_Lane_Wiki",
+      "destination_search_path": "/w/index.php",
+      "destination_content_path": "/wiki/",
+      "language": "EN"
+    },
+    {
+      "id": "en-b3313",
+      "origins_label": "B3313 Fandom Wiki",
+      "origins": [
+        {
+          "origin": "B3313 Fandom Wiki",
+          "origin_base_url": "b3313.fandom.com",
+          "origin_content_path": "/wiki/",
+          "origin_main_page": "B3313_Wiki"
+        }
+      ],
+      "destination": "W3313",
+      "destination_base_url": "wiki.b3313.org",
+      "destination_platform": "mediawiki",
+      "destination_icon": "w3313.png",
+      "destination_main_page": "W3313:Plexus",
       "destination_search_path": "/w/index.php",
       "destination_content_path": "/wiki/",
       "language": "EN"
@@ -5076,6 +5096,27 @@
       "language": "EN"
     },
     {
+      "id": "en-emberward",
+      "origins_label": "Emberward Fandom Wiki",
+      "origins": [
+        {
+          "origin": "Emberward Fandom Wiki",
+          "origin_base_url": "emberward.fandom.com",
+          "origin_content_path": "/wiki/",
+          "origin_main_page": "Emberward_Wiki"
+        }
+      ],
+      "destination": "Emberward Wiki",
+      "destination_base_url": "emberward.wiki.gg",
+      "destination_platform": "mediawiki",
+      "destination_icon": "emberwardwiki.png",
+      "destination_main_page": "Emberward_Wiki",
+      "destination_search_path": "/index.php",
+      "destination_content_path": "/wiki/",
+      "destination_host": "wiki.gg",
+      "language": "EN"
+    },
+    {
       "id": "en-empireofsin",
       "origins_label": "Empire of Sin Fandom Wiki",
       "origins": [
@@ -7353,6 +7394,26 @@
       "language": "EN"
     },
     {
+      "id": "en-hypixel",
+      "origins_label": "Hypixel Fandom Wiki",
+      "origins": [
+        {
+          "origin": "Hypixel Fandom Wiki",
+          "origin_base_url": "hypixel.fandom.com",
+          "origin_content_path": "/wiki/",
+          "origin_main_page": "Hypixel_Wiki"
+        }
+      ],
+      "destination": "Hypixel Wiki",
+      "destination_base_url": "hypixel.minecraft.wiki",
+      "destination_platform": "mediawiki",
+      "destination_icon": "hypixel.png",
+      "destination_main_page": "Hypixel_Wiki",
+      "destination_search_path": "/",
+      "destination_content_path": "/w/",
+      "language": "EN"
+    },
+    {
       "id": "en-hypixelskyblock",
       "origins_label": "Hypixel SkyBlock Fandom Wikis",
       "origins": [
@@ -7471,6 +7532,27 @@
       "destination_search_path": "/index.php",
       "destination_content_path": "/wiki/",
       "destination_host": "wiki.gg",
+      "language": "EN"
+    },
+    {
+      "id": "en-idleobeliskminer",
+      "origins_label": "Idle Obelisk Miner Fandom Wiki",
+      "origins": [
+        {
+          "origin": "Idle Obelisk Miner Fandom Wiki",
+          "origin_base_url": "obeliskminer.fandom.com",
+          "origin_content_path": "/wiki/",
+          "origin_main_page": "Obelisk_Miner_Wiki"
+        }
+      ],
+      "destination": "Idle Obelisk Miner Wiki",
+      "destination_base_url": "shminer.miraheze.org",
+      "destination_platform": "mediawiki",
+      "destination_icon": "idleobeliskminerwiki.png",
+      "destination_main_page": "Obelisk_Miner_Wiki",
+      "destination_search_path": "/w/index.php",
+      "destination_content_path": "/wiki/",
+      "destination_host": "Miraheze",
       "language": "EN"
     },
     {
@@ -7858,6 +7940,26 @@
       "destination_search_path": "/index.php",
       "destination_content_path": "/wiki/",
       "destination_host": "wiki.gg",
+      "language": "EN"
+    },
+    {
+      "id": "en-kaiserreich",
+      "origins_label": "Kaiserreich Fandom Wiki",
+      "origins": [
+        {
+          "origin": "Kaiserreich Fandom Wiki",
+          "origin_base_url": "kaiserreich.fandom.com",
+          "origin_content_path": "/wiki/",
+          "origin_main_page": "Kaiserreich_Fan_Wiki"
+        }
+      ],
+      "destination": "Kaiserreich Wiki",
+      "destination_base_url": "kaiserreich.wiki",
+      "destination_platform": "mediawiki",
+      "destination_icon": "kaiserreichwiki.png",
+      "destination_main_page": "The_Kaiserreich_Wiki",
+      "destination_search_path": "/w/index.php",
+      "destination_content_path": "/",
       "language": "EN"
     },
     {
@@ -8783,6 +8885,27 @@
       "language": "EN"
     },
     {
+      "id": "en-lovenikki",
+      "origins_label": "Love Nikki-Dress UP Queen! Fandom Wiki",
+      "origins": [
+        {
+          "origin": "Love Nikki-Dress UP Queen! Fandom Wiki",
+          "origin_base_url": "lovenikki.fandom.com",
+          "origin_content_path": "/wiki/",
+          "origin_main_page": "Love_Nikki-Dress_UP_Queen!_Wiki"
+        }
+      ],
+      "destination": "Love Nikki Wiki",
+      "destination_base_url": "lovenikki.miraheze.org",
+      "destination_platform": "mediawiki",
+      "destination_icon": "lovenikkiwiki.png",
+      "destination_main_page": "Love_Nikki-Dress_UP_Queen!_Wiki",
+      "destination_search_path": "/w/index.php",
+      "destination_content_path": "/wiki/",
+      "destination_host": "Miraheze",
+      "language": "EN"
+    },
+    {
       "id": "en-mabinogi",
       "origins_label": "Mabinogi Fandom Wiki",
       "origins": [
@@ -9582,6 +9705,27 @@
       "language": "EN"
     },
     {
+      "id": "en-monstersanctuary",
+      "origins_label": "Monster Sanctuary Fandom Wiki",
+      "origins": [
+        {
+          "origin": "Monster Sanctuary Fandom Wiki",
+          "origin_base_url": "monster-sanctuary.fandom.com",
+          "origin_content_path": "/wiki/",
+          "origin_main_page": "Monster_Sanctuary_Wiki"
+        }
+      ],
+      "destination": "Monster Sanctuary Wiki",
+      "destination_base_url": "monstersanctuary.wiki.gg",
+      "destination_platform": "mediawiki",
+      "destination_icon": "monstersanctuarywiki.png",
+      "destination_main_page": "Monster_Sanctuary_Wiki",
+      "destination_search_path": "/index.php",
+      "destination_content_path": "/wiki/",
+      "destination_host": "wiki.gg",
+      "language": "EN"
+    },
+    {
       "id": "en-monstersandmemories",
       "origins_label": "Monsters & Memories Fandom Wiki",
       "origins": [
@@ -9642,6 +9786,27 @@
       "destination_search_path": "/index.php",
       "destination_content_path": "/wiki/",
       "destination_host": "wiki.gg",
+      "language": "EN"
+    },
+    {
+      "id": "en-moviestarplanet",
+      "origins_label": "MovieStarPlanet Fandom Wiki",
+      "origins": [
+        {
+          "origin": "MovieStarPlanet Fandom Wiki",
+          "origin_base_url": "moviestarplanet.fandom.com",
+          "origin_content_path": "/wiki/",
+          "origin_main_page": "MovieStarPlanet"
+        }
+      ],
+      "destination": "MovieStarPlanet Wiki",
+      "destination_base_url": "moviestarplanet.miraheze.org",
+      "destination_platform": "mediawiki",
+      "destination_icon": "moviestarplanetwiki.png",
+      "destination_main_page": "Main_Page",
+      "destination_search_path": "/w/index.php",
+      "destination_content_path": "/wiki/",
+      "destination_host": "Miraheze",
       "language": "EN"
     },
     {
@@ -13893,6 +14058,26 @@
       "language": "EN"
     },
     {
+      "id": "en-taskmaster",
+      "origins_label": "Taskmaster Fandom Wiki",
+      "origins": [
+        {
+          "origin": "Taskmaster Fandom Wiki",
+          "origin_base_url": "taskmaster.fandom.com",
+          "origin_content_path": "/wiki/",
+          "origin_main_page": "Taskmaster_Wiki"
+        }
+      ],
+      "destination": "Taskmaster Wiki",
+      "destination_base_url": "taskmaster.wiki",
+      "destination_platform": "mediawiki",
+      "destination_icon": "tmwax.png",
+      "destination_main_page": "Taskmaster.wiki",
+      "destination_search_path": "/index.php",
+      "destination_content_path": "/",
+      "language": "EN"
+    },
+    {
       "id": "en-tcoaal",
       "origins_label": "The Coffin of Andy and Leyley Fandom Wiki",
       "origins": [
@@ -14273,6 +14458,26 @@
       "destination_search_path": "/index.php",
       "destination_content_path": "/wiki/",
       "destination_host": "wiki.gg",
+      "language": "EN"
+    },
+    {
+      "id": "en-theresidents",
+      "origins_label": "Meet The Residents Fandom Wiki",
+      "origins": [
+        {
+          "origin": "Meet The Residents Fandom Wiki",
+          "origin_base_url": "meettheresidents.fandom.com",
+          "origin_content_path": "/wiki/",
+          "origin_main_page": "Meet_The_Residents_Wiki"
+        }
+      ],
+      "destination": "RZWiki",
+      "destination_base_url": "residents.wiki",
+      "destination_platform": "mediawiki",
+      "destination_icon": "rzwiki.png",
+      "destination_main_page": "Home",
+      "destination_search_path": "/index.php",
+      "destination_content_path": "/",
       "language": "EN"
     },
     {
@@ -17150,6 +17355,27 @@
       "destination_platform": "mediawiki",
       "destination_icon": "isaacrebirthwiki.png",
       "destination_main_page": "Binding_of_Isaac:_Rebirth_Wiki",
+      "destination_search_path": "/index.php",
+      "destination_content_path": "/wiki/",
+      "destination_host": "wiki.gg",
+      "language": "FR"
+    },
+    {
+      "id": "fr-bungostraydogs",
+      "origins_label": "Bungô Stray Dogs Fandom Wiki",
+      "origins": [
+        {
+          "origin": "Bungô Stray Dogs Fandom Wiki",
+          "origin_base_url": "bungo-stray-dogs.fandom.com/fr",
+          "origin_content_path": "/wiki/",
+          "origin_main_page": "Wiki_Bungô_Stray_Dogs"
+        }
+      ],
+      "destination": "Bungô Stray Dogs Wiki",
+      "destination_base_url": "bungostraydogs.wiki.gg/fr",
+      "destination_platform": "mediawiki",
+      "destination_icon": "bungostraydogswiki.png",
+      "destination_main_page": "Bungô_Stray_Dogs_Wiki",
       "destination_search_path": "/index.php",
       "destination_content_path": "/wiki/",
       "destination_host": "wiki.gg",
